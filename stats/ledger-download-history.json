@@ -4817,6 +4817,103 @@
           ]
         }
       ]
+    },
+    {
+      "day": "2026-12-10",
+      "checkedAt": "2026-12-10T11:35:42Z",
+      "total": 50,
+      "releases": [
+        {
+          "id": 474623033,
+          "version": "v0.7.0",
+          "publishedAt": "2026-12-09T03:04:24Z",
+          "downloads": 5,
+          "assets": [
+            {
+              "id": 853442314,
+              "name": "Ledger-0.7.0-x64-Setup.exe",
+              "downloads": 3
+            },
+            {
+              "id": 853443432,
+              "name": "Ledger-Windows-Setup.exe",
+              "downloads": 2
+            }
+          ]
+        },
+        {
+          "id": 427441549,
+          "version": "v0.6.1",
+          "publishedAt": "2026-10-29T04:02:07Z",
+          "downloads": 18,
+          "assets": [
+            {
+              "id": 687258781,
+              "name": "Ledger-0.6.1-x64-Setup.exe",
+              "downloads": 5
+            },
+            {
+              "id": 687259838,
+              "name": "Ledger-Windows-Setup.exe",
+              "downloads": 13
+            }
+          ]
+        },
+        {
+          "id": 412648036,
+          "version": "v0.6.0",
+          "publishedAt": "2026-10-14T11:40:50Z",
+          "downloads": 9,
+          "assets": [
+            {
+              "id": 640197937,
+              "name": "Ledger-0.6.0-x64-Setup.exe",
+              "downloads": 5
+            },
+            {
+              "id": 640198847,
+              "name": "Ledger-Windows-Setup.exe",
+              "downloads": 4
+            }
+          ]
+        },
+        {
+          "id": 398455489,
+          "version": "v0.5.1",
+          "publishedAt": "2026-09-28T17:49:35Z",
+          "downloads": 11,
+          "assets": [
+            {
+              "id": 595942160,
+              "name": "Ledger-0.5.1-x64-Setup.exe",
+              "downloads": 7
+            },
+            {
+              "id": 595943036,
+              "name": "Ledger-Windows-Setup.exe",
+              "downloads": 4
+            }
+          ]
+        },
+        {
+          "id": 398215807,
+          "version": "v0.5.0",
+          "publishedAt": "2026-09-28T12:13:23Z",
+          "downloads": 7,
+          "assets": [
+            {
+              "id": 595330270,
+              "name": "Ledger-0.5.0-x64-Setup.exe",
+              "downloads": 4
+            },
+            {
+              "id": 595331062,
+              "name": "Ledger-Windows-Setup.exe",
+              "downloads": 3
+            }
+          ]
+        }
+      ]
     }
   ]
 }
